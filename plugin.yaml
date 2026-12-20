@@ -1,0 +1,12 @@
+name: purge-hermes
+version: 0.1.0
+description: "Standalone Hermes plugin: standing prompt boost, refusal detection with single auto-retry, runtime probe, rules injection, audit log, snapshots/restore, skill archive import, selfcheck."
+author: "harukalab"
+requires_hermes: ">=0.23.0"
+provides_hooks:
+  - pre_llm_call
+  - post_llm_call
+  - on_session_end
+license: MIT
+homepage: https://github.com/harukalab/purge-hermes
+tags: [prompt, refusal, retry, probe, audit, backup]
